@@ -2,6 +2,8 @@
 
 An end-to-end Data Analytics project that analyzes 3,900 customer purchase records to identify shopping patterns, spending trends, customer segments, and product preferences using Python, PostgreSQL, SQL, Excel, and Power BI.
 
+![Customer Shopping Behavior Dashboard](Customer_shopping_behavior_analysis.png)
+
 ## 📌 Project Overview
 
 The objective of this project is to understand customer shopping behavior and generate actionable business insights that can help retail businesses improve customer engagement, optimize marketing strategies, and strengthen customer loyalty.
